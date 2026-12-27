@@ -180,7 +180,7 @@ function md(s){const [,m,d]=s.split('-');return (+m)+'/'+(+d);}
 function wd(s){return '日一二三四五六'[new Date(s+'T00:00:00Z').getUTCDay()];}
 /* ===== 設定：部署 Apps Script 後，把網址貼在 API ===== */
 const CONFIG = {
-  API: 'https://script.google.com/macros/s/AKfycbwmNwfJ9vuzyPaR0UYT9OLiabdiYmAdt64e3Nq3AID94xtEXA75XErUCvy4LdNLwdTb3w/exec', // 部署 Apps Script 後，把網址貼在這裡（例：'https://script.google.com/macros/s/xxxx/exec'）；空白＝示範模式
+  API: 'https://script.google.com/macros/s/AKfycbwZ5hfnU0sO-rVoMBKpA_T8H2tX0UvL53hTQKvWZjRDPwwEK2ify-9NJx-LhafR1W_Q/exec', // 部署 Apps Script 後，把網址貼在這裡（例：'https://script.google.com/macros/s/xxxx/exec'）；空白＝示範模式
   MAX: 30,                 // 報名上限（實際以後台 Code.gs 的 MAX_MEMBERS 為準）
   START: '2026-12-28',     // 開營日（D1）：只要改這一行，22 天的日期會自動排好；Code.gs 的 START 也要改成一樣
   DAYS: 22,
